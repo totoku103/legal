@@ -172,7 +172,7 @@
   <!-- ============ KOREAN ============ -->
   <div id="content-ko" class="content active">
     <h1>뛸까(ttwilkka) 개인정보처리방침</h1>
-    <div class="last-updated">최종 수정일: 2026-11-08</div>
+    <div class="last-updated">최종 수정일: 2026-11-09</div>
 
     <p>뛸까(ttwilkka, 이하 "앱")는 등록한 지하철역이나 버스 정류장 근처에 가면 다음 열차·버스 도착 시간과 걸음 속도를 알려주는 앱입니다.
     본 방침은 개인정보 보호법(PIPA), 위치정보의 보호 및 이용 등에 관한 법률, EU 일반 데이터 보호 규정(GDPR),
@@ -181,11 +181,11 @@
     <h2>1. 핵심 요약</h2>
     <ul>
       <li>앱은 회원가입·로그인 기능이 없으며 이름, 이메일, 전화번호 등 계정 정보를 수집하지 않습니다.</li>
-      <li><strong>위치 정보는 기기 안에서만 처리하며 서버로 전송하거나 저장하지 않습니다.</strong></li>
+      <li><strong>위치 좌표와 거리는 기기 안에서만 처리하며 서버로 전송하거나 저장하지 않습니다.</strong> 다만 잠금 화면 표시(실시간 현황)를 켠 곳에서는, 표시하는 동안 그 역·정류장과 푸시 토큰이 서버에 일시적으로 저장됩니다(표시가 끝나면 삭제, 최대 90분).</li>
       <li><strong>건강 앱의 걷기 속도는 사용자가 설정에서 켠 경우에만 읽고, 기기 안에서만 사용하며 서버로 전송하지 않습니다.</strong></li>
       <li>서버로는 조회하는 지하철 탑승 지점과 방향, 버스 정류장과 노선만 전송됩니다. 역·정류장 검색은 기기에 내려받은 목록에서 하므로 검색어를 보내지 않습니다. 이 정보로 사용자를 식별하지 않습니다.</li>
       <li>Apple Watch 앱을 쓰면 등록한 역·정류장 목록이 사용자의 짝지은 Apple Watch로만 전달됩니다. 개발자 서버를 거치지 않습니다.</li>
-      <li>광고, 이용 통계 분석, 추적 기능이 없습니다.</li>
+      <li>광고와 추적 기능이 없습니다. 서비스 개선을 위해 역·정류장별 하루 이용 횟수만 집계하며, 이 집계에는 기기나 사용자를 구분하는 정보가 없습니다.</li>
     </ul>
 
     <h2>2. 위치 정보</h2>
@@ -195,8 +195,11 @@
       <li>역이나 정류장까지의 거리를 계산해 걸음 속도 안내</li>
       <li>정류장 검색 결과와 지도, 근처 역·정류장 추천을 가까운 순으로 보여주기</li>
     </ul>
-    <p>반경 판단, 거리 계산, 가까운 순 정렬은 모두 iOS와 앱이 기기 안에서 처리합니다. 위치 좌표는 서버를 포함한 외부로 전송되지 않으며
+    <p>반경 판단, 거리 계산, 가까운 순 정렬은 모두 iOS와 앱이 기기 안에서 처리합니다. 위치 좌표와 거리는 서버를 포함한 외부로 전송되지 않으며
     앱이 별도로 기록하거나 보관하지 않습니다.</p>
+    <p>잠금 화면 표시는 등록한 곳의 반경 안에 있을 때만 켜집니다. 따라서 표시하는 동안 서버에 전달되는 역·정류장 정보로부터
+    이용자가 그 시간에 해당 역·정류장 근처에 있다는 사실이 추정될 수 있습니다. 서버는 이 정보를 이름, 계정 등 이용자를 식별하는 정보와 연결하지 않으며,
+    표시가 끝나면 삭제합니다(아래 5항). 이를 원하지 않으면 등록한 곳마다 '잠금 화면에 표시'를 끄거나 iOS 설정 → 뛸까 → 실시간 현황을 끄면 됩니다.</p>
     <p>앱을 닫아둔 상태에서도 알림을 받으려면 위치 권한을 '항상 허용'으로 설정해야 합니다. 위치 권한은 iOS 설정 → 개인정보 보호 및 보안 →
     위치 서비스에서 언제든지 변경하거나 끌 수 있으며, 끄면 자동 알림만 동작하지 않고 검색과 도착 정보 조회는 계속 이용할 수 있습니다.</p>
 
@@ -232,15 +235,23 @@
       <tr><td>내려받은 목록의 버전 값</td><td>역·정류장 목록과 공휴일이 바뀌었는지 확인 (하루 한 번)</td><td>보관하지 않음</td></tr>
       <tr><td>역·정류장 검색어</td><td>목록을 아직 내려받지 못했을 때만 서버에서 검색</td><td>보관하지 않음</td></tr>
       <tr><td>접속 IP 주소</td><td>과도한 호출을 막기 위한 분당 호출 수 계산</td><td>서버 메모리에서 1분 동안만 사용 후 폐기. 파일이나 데이터베이스에 기록하지 않음</td></tr>
+      <tr><td>잠금 화면 표시의 푸시 토큰, 표시 중인 역·정류장(탑승 지점과 방향 또는 정류장과 노선), 앱이 계산한 걸음 안내 문구와 그 대상 차의 도착 시각</td><td>앱이 잠든 동안 잠금 화면·다이나믹 아일랜드의 도착 시간을 서버가 푸시로 고치기</td><td>표시가 끝나면 즉시 삭제. 앱이 60분 동안 다시 알리지 않으면 표시를 끝내고 늦어도 90분 안에 삭제</td></tr>
+      <tr><td>잠금 화면 시작용 푸시 토큰과 표시 내용(역·정류장 이름, 노선, 방향, 도착 시각, 걸음 안내 문구)</td><td>화면이 꺼진 채 반경에 들어가 iOS가 앱의 표시 시작을 막았을 때, 서버가 푸시로 표시를 시작</td><td>보관하지 않음. 받은 즉시 Apple 푸시 서버로 전달</td></tr>
     </table>
+    <h3>이용 집계</h3>
+    <p>어느 역·정류장을 많이 이용하는지 파악해 서비스를 개선하려고, 도착 정보 조회와 잠금 화면 표시 시작을 역·정류장별 하루 횟수로 집계합니다.
+    집계에는 날짜, 역·정류장(탑승 지점과 방향 또는 정류장), 횟수만 있으며 기기, 접속 IP 주소, 푸시 토큰 등 이용자를 구분할 수 있는 정보는 넣지 않습니다.
+    집계는 400일 동안 보관한 뒤 삭제합니다.</p>
     <p>Apple Watch 앱도 도착 정보를 보여주기 위해 같은 서버에 지하철 탑승 지점이나 버스 정류장·노선 번호를 보냅니다. 보내는 항목과 보관 방식은 위와 같습니다.</p>
-    <p>서버는 기기 식별자, 위치, 건강 정보, 등록한 역·정류장 목록을 받지 않습니다.
+    <p>서버는 위치 좌표, 건강 정보, 등록한 역·정류장 전체 목록, 광고 식별자를 받지 않습니다. 푸시 토큰은 Apple이 잠금 화면 표시마다 발급하는 값으로, 이용자의 이름이나 계정과 연결되지 않습니다.
     버스 도착 정보는 서버가 정류장 번호로 서울특별시와 경기도의 공공 API에 조회하며, 이때 사용자에 관한 정보는 전달하지 않습니다.</p>
 
     <h2>6. 알림, 실시간 현황, Apple Watch</h2>
-    <p>도착 알림과 잠금 화면·다이나믹 아일랜드의 실시간 현황(Live Activity)은 기기 안에서 만들어집니다.
-    푸시 알림 서버를 사용하지 않으며, 이를 위해 개인정보를 수집하거나 외부로 전송하지 않습니다.
-    알림과 실시간 현황은 iOS 설정에서 언제든지 끌 수 있습니다.</p>
+    <p>도착 알림은 기기 안에서 만들어집니다. 잠금 화면·다이나믹 아일랜드의 실시간 현황(Live Activity)은 앱이 깨어 있을 때 기기 안에서 만들고 고치며,
+    앱이 잠든 동안에는 서버가 Apple 푸시 알림 서비스(APNs)로 도착 시간을 이어서 고칩니다. 화면이 꺼진 채 반경에 들어가 iOS가 앱의 표시 시작을 막으면,
+    앱이 서버에 시작을 요청하고 서버가 APNs로 표시를 시작합니다. 이때 전달하는 정보와 보관 기간은 5항과 같습니다.</p>
+    <p>잠금 화면 표시는 등록한 곳마다 '잠금 화면에 표시'로 끄거나, iOS 설정 → 뛸까 → 실시간 현황에서 모두 끌 수 있습니다. 끄면 서버로 푸시 토큰과 역·정류장을 보내지 않습니다.
+    알림은 iOS 설정에서 언제든지 끌 수 있습니다.</p>
     <p>Apple Watch 앱이 설치되어 있으면 iPhone 앱은 등록한 역·정류장 목록을 Apple의 WatchConnectivity 기능으로 짝지은 Apple Watch에 직접 전달합니다.
     위치와 건강 정보는 전달하지 않으며, 이 전달은 개발자 서버를 거치지 않습니다.</p>
 
@@ -249,11 +260,13 @@
     <table>
       <tr><th>받는 자</th><th>국가</th><th>항목</th><th>목적</th><th>보유 기간</th></tr>
       <tr><td>Cloudflare, Inc.</td><td>미국 등 Cloudflare 네트워크 소재국</td><td>접속 IP 주소, 요청 정보</td><td>네트워크 전송, 보안(공격 차단)</td><td>Cloudflare 정책에 따름</td></tr>
+      <tr><td>Apple Inc.</td><td>미국</td><td>푸시 토큰, 잠금 화면 표시 내용(역·정류장 이름, 노선, 방향, 도착 시각, 걸음 안내 문구)</td><td>잠금 화면 표시를 기기로 전달(APNs)</td><td>Apple 정책에 따름</td></tr>
     </table>
     <p>이전은 앱을 사용할 때 네트워크로 이루어집니다. Cloudflare의 처리 방식은
-    <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a>을 참고하십시오.
-    이전을 원하지 않으면 앱 사용을 중단하면 됩니다. 이 경우 도착 정보를 조회할 수 없습니다.
-    위치 정보와 건강 정보는 기기 밖으로 나가지 않으므로 이전 대상이 아닙니다.</p>
+    <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a>과
+    <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>을 참고하십시오.
+    이전을 원하지 않으면 앱 사용을 중단하면 됩니다. 이 경우 도착 정보를 조회할 수 없습니다. Apple로의 이전만 원하지 않으면 잠금 화면 표시를 끄면 됩니다.
+    위치 좌표와 건강 정보는 기기 밖으로 나가지 않으므로 이전 대상이 아닙니다.</p>
 
     <h2>8. 제3자 제공</h2>
     <p>앱은 개인정보를 판매하거나 제3자에게 제공하지 않습니다.</p>
@@ -265,7 +278,8 @@
     <ul>
       <li>위치·알림 권한은 iOS 설정에서, 건강 데이터 읽기 권한은 iOS 설정 → 건강 → 데이터 접근 및 기기에서 언제든지 철회할 수 있습니다.</li>
       <li>기기 내 데이터는 앱에서 등록한 역·정류장을 지우거나 앱을 삭제하면 제거됩니다.</li>
-      <li>개발자는 사용자를 식별할 수 있는 정보를 보관하지 않아 열람·삭제할 대상이 없습니다. 그 밖의 문의는 아래 이메일로 연락 주십시오.</li>
+      <li>잠금 화면 표시를 끝내거나 끄면 서버의 푸시 토큰과 역·정류장 정보가 삭제됩니다.</li>
+      <li>개발자는 사용자를 식별할 수 있는 정보를 보관하지 않으며, 이용 집계에도 개인을 구분하는 정보가 없어 특정인의 기록을 찾아 열람·삭제할 수 없습니다. 그 밖의 문의는 아래 이메일로 연락 주십시오.</li>
     </ul>
     <div class="highlight-box">
       문의: <a href="mailto:support@therene.co.kr">support@therene.co.kr</a>
@@ -274,6 +288,7 @@
     <h2>11. 개인정보처리방침 변경 안내</h2>
     <p>본 방침이 변경될 경우, 변경 내용은 이 페이지에 최신 수정일과 함께 게시됩니다.</p>
     <ul>
+      <li>2026-11-09: 잠금 화면 표시의 서버 푸시(푸시 토큰과 표시 중인 역·정류장의 일시 저장, Apple 푸시 서비스로의 전달)와 역·정류장별 이용 횟수 집계 반영</li>
       <li>2026-11-08: 버스 정류장·노선 전송, 기기 내 검색과 목록 저장, 건강 앱 걷기 속도(선택), Apple Watch 앱과 목록 전달 반영</li>
       <li>2026-11-07: 최초 게시</li>
     </ul>
@@ -286,7 +301,7 @@
   <!-- ============ ENGLISH ============ -->
   <div id="content-en" class="content">
     <h1>Ttwilkka (뛸까) Privacy Policy</h1>
-    <div class="last-updated">Last Updated: November 8, 2026</div>
+    <div class="last-updated">Last Updated: November 9, 2026</div>
 
     <p>Ttwilkka ("the App") tells you when the next train or bus arrives and suggests a walking pace when you get near a
     subway station or bus stop you registered. This policy explains how the App handles data, in line with the Korean
@@ -296,11 +311,11 @@
     <h2>1. Summary</h2>
     <ul>
       <li>The App has no sign-up or login and collects no account information such as name, email, or phone number.</li>
-      <li><strong>Location is processed only on your device and is never sent to or stored on a server.</strong></li>
+      <li><strong>Location coordinates and distances are processed only on your device and are never sent to or stored on a server.</strong> However, for places where the Lock Screen display (Live Activity) is on, the station or stop being shown and a push token are kept on our server temporarily while it is shown (deleted when it ends, within 90 minutes at most).</li>
       <li><strong>Walking speed from the Health app is read only if you turn it on in Settings, is used only on your device, and is never sent to a server.</strong></li>
       <li>Only the subway platform and direction, or the bus stop and routes, you look up are sent to the server. Station and stop search runs on a list downloaded to your device, so search terms are not sent. None of this is used to identify you.</li>
       <li>If you use the Apple Watch app, your list of registered stations and stops is sent only to your paired Apple Watch, never through our server.</li>
-      <li>The App contains no ads, analytics, or tracking.</li>
+      <li>The App contains no ads or tracking. To improve the service, we count only daily usage per station or stop; these counts contain nothing that distinguishes a device or person.</li>
     </ul>
 
     <h2>2. Location</h2>
@@ -310,8 +325,12 @@
       <li>Calculate the distance to it to suggest a walking pace</li>
       <li>Sort stop search results, the map, and nearby suggestions by distance</li>
     </ul>
-    <p>All of this is handled on your device by iOS and the App. Location coordinates are never sent anywhere, including our
+    <p>All of this is handled on your device by iOS and the App. Location coordinates and distances are never sent anywhere, including our
     server, and the App does not record or keep them.</p>
+    <p>The Lock Screen display turns on only while you are within the radius of a registered place. The station or stop sent to our server
+    while it is shown may therefore indicate that you are near it at that time. The server does not link this to your name, account, or anything
+    that identifies you, and deletes it when the display ends (see Section 5). If you do not want this, turn off "Show on Lock Screen" for each place,
+    or turn off Live Activities in iOS Settings → 뛸까.</p>
     <p>To receive alerts while the App is closed, location access must be set to "Always". You can change or turn it off
     at any time in iOS Settings → Privacy &amp; Security → Location Services. Without it, only automatic alerts stop working;
     search and arrival lookups remain available.</p>
@@ -349,15 +368,23 @@
       <tr><td>Version value of downloaded lists</td><td>Checking once a day whether the station/stop lists or holidays changed</td><td>Not retained</td></tr>
       <tr><td>Station or stop search term</td><td>Only when the list has not been downloaded yet</td><td>Not retained</td></tr>
       <tr><td>IP address</td><td>Counting requests per minute to prevent abuse</td><td>Held in server memory for one minute, then discarded. Not written to files or databases</td></tr>
+      <tr><td>Push token of a Lock Screen display, the station or stop being shown (platform and direction, or stop and routes), and the walking-pace text the App computed with the arrival time it refers to</td><td>Letting the server update arrival times on the Lock Screen and Dynamic Island by push while the App is asleep</td><td>Deleted as soon as the display ends. If the App does not check in for 60 minutes, the display is ended and the data is deleted within 90 minutes at most</td></tr>
+      <tr><td>Start push token and display content (station or stop name, line, direction, arrival times, walking-pace text)</td><td>Starting the display by push when iOS blocks the App from starting it, such as when you enter the radius with the screen off</td><td>Not retained. Forwarded immediately to Apple's push service</td></tr>
     </table>
+    <h3>Usage Counts</h3>
+    <p>To learn which stations and stops are used most and improve the service, we count arrival lookups and Lock Screen display starts per station or stop per day.
+    The counts contain only the date, the station or stop (platform and direction, or stop), and the number. No device, IP address, push token, or anything else that could distinguish a user is included.
+    Counts are kept for 400 days and then deleted.</p>
     <p>The Apple Watch app also sends the subway platform or bus stop and route numbers to the same server to show arrivals. The items and retention are the same as above.</p>
-    <p>The server does not receive device identifiers, your location, health data, or your list of registered stations and stops.
+    <p>The server does not receive your location coordinates, health data, your full list of registered stations and stops, or advertising identifiers. A push token is a value Apple issues for each Lock Screen display and is not linked to your name or account.
     For bus arrivals, the server queries the Seoul Metropolitan Government and Gyeonggi Province public APIs by stop number and passes no information about you.</p>
 
     <h2>6. Notifications, Live Activities, and Apple Watch</h2>
-    <p>Arrival notifications and the Live Activity on the Lock Screen and Dynamic Island are created on your device.
-    No push notification server is used, and no personal information is collected or transmitted for them.
-    You can turn them off at any time in iOS Settings.</p>
+    <p>Arrival notifications are created on your device. The Live Activity on the Lock Screen and Dynamic Island is created and updated on your device while the App is awake;
+    while the App is asleep, our server keeps updating arrival times through the Apple Push Notification service (APNs). If iOS blocks the App from starting the display,
+    such as when you enter the radius with the screen off, the App asks our server to start it and the server starts it through APNs. The data sent and its retention are described in Section 5.</p>
+    <p>You can turn off the Lock Screen display per place with "Show on Lock Screen", or entirely in iOS Settings → 뛸까 → Live Activities. When it is off, no push token or station is sent to our server.
+    You can turn off notifications at any time in iOS Settings.</p>
     <p>If the Apple Watch app is installed, the iPhone app sends your list of registered stations and stops directly to your paired
     Apple Watch using Apple's WatchConnectivity. Location and health data are not sent, and this transfer does not pass through our server.</p>
 
@@ -366,11 +393,13 @@
     <table>
       <tr><th>Recipient</th><th>Country</th><th>Items</th><th>Purpose</th><th>Retention</th></tr>
       <tr><td>Cloudflare, Inc.</td><td>United States and other countries in the Cloudflare network</td><td>IP address, request information</td><td>Network delivery, security (attack protection)</td><td>Per Cloudflare's policy</td></tr>
+      <tr><td>Apple Inc.</td><td>United States</td><td>Push token, Lock Screen display content (station or stop name, line, direction, arrival times, walking-pace text)</td><td>Delivering the Lock Screen display to your device (APNs)</td><td>Per Apple's policy</td></tr>
     </table>
     <p>The transfer occurs over the network whenever you use the App. See the
-    <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. If you do not wish this transfer,
-    you may stop using the App, in which case arrival information will not be available.
-    Location and health data never leave your device and are not transferred.</p>
+    <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> and the
+    <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>. If you do not wish this transfer,
+    you may stop using the App, in which case arrival information will not be available. To avoid only the transfer to Apple, turn off the Lock Screen display.
+    Location coordinates and health data never leave your device and are not transferred.</p>
 
     <h2>8. Third-Party Sharing</h2>
     <p>The App does not sell or share personal information with third parties.</p>
@@ -382,7 +411,8 @@
     <ul>
       <li>You can revoke location and notification access in iOS Settings, and Health read access in iOS Settings → Health → Data Access &amp; Devices, at any time.</li>
       <li>Data on your device is removed when you delete registered stations and stops or uninstall the App.</li>
-      <li>The developer keeps no information that identifies you, so there is nothing to access or delete. For other questions, contact us below.</li>
+      <li>Ending or turning off the Lock Screen display deletes the push token and station or stop from our server.</li>
+      <li>The developer keeps no information that identifies you, and the usage counts contain nothing that distinguishes individuals, so we cannot find, show, or delete a particular person's records. For other questions, contact us below.</li>
     </ul>
     <div class="highlight-box">
       Contact: <a href="mailto:support@therene.co.kr">support@therene.co.kr</a>
@@ -391,6 +421,7 @@
     <h2>11. Changes to This Policy</h2>
     <p>Changes will be posted on this page with the latest update date.</p>
     <ul>
+      <li>2026-11-09: Added server push for the Lock Screen display (temporary storage of push tokens and the station or stop being shown, delivery through Apple's push service) and daily usage counts per station or stop</li>
       <li>2026-11-08: Added bus stop and route lookups, on-device search with downloaded lists, optional Health app walking speed, and the Apple Watch app with list transfer to the watch</li>
       <li>2026-11-07: Initial publication</li>
     </ul>
@@ -405,7 +436,7 @@
 <div class="footer">
   &copy; 2026 ttwilkka &middot;
   <a href="mailto:support@therene.co.kr">support@therene.co.kr</a> &middot;
-  <span>Last Updated: November 8, 2026</span>
+  <span>Last Updated: November 9, 2026</span>
 </div>
 
 <script>
