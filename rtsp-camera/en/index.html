@@ -33,14 +33,14 @@
   <main>
     <a class="back" href="../../">← therene Legal</a> · <a class="back" href="../">한국어</a>
     <h1>RTSP Camera Privacy Policy</h1>
-    <p class="meta">Last updated: 2026-10-09 · Effective: 2026-10-09</p>
+    <p class="meta">Last updated: 2026-11-24 · Effective: 2026-11-24</p>
 
     <div class="callout">
       <strong>Summary:</strong> The developer does <strong>not collect</strong> your personal data.
       Camera/microphone video and audio are sent only to the destination you choose (an RTSP client or
       web browser on the same network, or a relay server you set up yourself), without passing through or being
-      stored on the developer's servers. If you enable motion detection, snapshot images are stored
-      <strong>only on your device</strong>. However, this app shows ads, and Google AdMob may collect
+      stored on the developer's servers. Motion detection snapshots and diagnostic records used to check app stability are stored
+      <strong>only on your device</strong>; diagnostic records leave the device only when you share them yourself. However, this app shows ads, and Google AdMob may collect
       some data (such as device identifiers and approximate location) to serve them (non-personalized ads only, no user tracking).
     </div>
 
@@ -49,6 +49,7 @@
       <p>The developer does <strong>not collect or store</strong> any personal data. The app has no
       sign-up, login, or account. However, a third-party advertising SDK (Google AdMob) collects data
       to serve ads — see section 4 for details.</p>
+      <p>If you choose to send the in-app diagnostics report (see section 3) to the developer, it is used only to respond to your inquiry and fix the problem, and is deleted afterwards.</p>
     </section>
 
     <section>
@@ -72,6 +73,7 @@
         <li><strong>UserDefaults</strong>: App settings such as the authentication username/Realm, relay (RTMP) address, motion detection on/off and sensitivity, video filter, camera (front/back), video quality, browser viewing on/off, and whether the connection guide has been shown.</li>
         <li><strong>Keychain</strong>: RTSP authentication password and relay stream key (stored encrypted).</li>
         <li><strong>Motion event snapshots</strong>: When motion detection is enabled, still images (JPEG) captured at the moment of detection are kept in the app's private storage, up to 100 images; older items are deleted automatically when the limit is exceeded. You can delete them all in the app, and they are never transmitted externally.</li>
+        <li><strong>Diagnostic records</strong>: To investigate stability problems such as unexpected terminations, the app keeps its running and streaming state (elapsed time, viewer count, stream settings), memory usage, device thermal level, error events, device model and iOS version, and crash and performance reports that iOS delivers to the app on the device (MetricKit) in its private storage (the latest 2,000 event lines and 10 reports). They contain no video, audio, IP addresses, or passwords. They are never sent to the developer automatically; they are passed to a destination you pick (mail, messages, etc.) only when you choose to share them in <strong>Settings → Diagnostics report</strong>. You can delete them on the same screen at any time.</li>
       </ul>
     </section>
 
