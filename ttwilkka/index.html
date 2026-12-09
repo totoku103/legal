@@ -260,7 +260,7 @@
       <li>신청할 때 보내는 것: 앱이 기기에서 임의로 만든 신청 식별값. 이름, 연락처, 위치 좌표, 기기 정보는 보내지 않습니다. 신청 식별값은 알림 시간대 깨움에 쓰는 설치 식별값과 다른 값이며, 서버는 두 값을 서로 연결하지 않습니다.</li>
       <li>서버에 두는 것: 신청 식별값, 승인·대기·거절 상태, 신청한 순서와 시각, 승인한 시각과 승인이 효력을 갖는 시각, 마지막으로 확인한 날짜. 서버의 데이터베이스(디스크)에 저장합니다. 조회한 정류장, 접속 IP 주소, 푸시 토큰은 함께 저장하지 않습니다.</li>
       <li>승인 증표: 승인된 신청이면 서버가 신청 식별값과 증표를 내준 날짜(신청하거나 상태를 다시 확인한 날)에 서명한 증표를 앱에 돌려주고, 앱은 이를 기기에 저장합니다. 앱은 버스 노선·도착 조회, 버스 잠금 화면 표시 등록, 버스 정류장이 포함된 알림 시간대 깨움 등록에 이 증표를 함께 보냅니다. 지하철 조회와 목록 내려받기에는 보내지 않습니다.</li>
-      <li>서버가 증표로 하는 일: 승인된 신청인지(서명과 날짜)만 확인합니다. 증표에 신청 식별값이 들어 있어 같은 신청에서 온 버스 요청임을 서버가 알 수 있으나, 서버는 증표나 신청 식별값을 조회한 정류장과 함께 저장하거나 기록하지 않습니다.</li>
+      <li>서버가 증표로 하는 일: 서명과 날짜를 확인하고, 증표에 든 신청 식별값으로 그 신청이 지금도 승인돼 있는지 서버의 신청 정보에서 확인합니다(운영자가 신청을 지우거나 거절하거나 승인을 거두면 그 증표로는 버스를 쓸 수 없습니다). 확인 결과는 서버 메모리에 신청 식별값과 함께 30초 동안만 둡니다. 증표에 신청 식별값이 들어 있어 같은 신청에서 온 버스 요청임을 서버가 알 수 있으나, 서버는 증표나 신청 식별값을 조회한 정류장과 함께 저장하거나 기록하지 않습니다.</li>
       <li>다시 확인: 앱은 신청 상태를 하루에 한 번(앱을 열 때 또는 서버가 앱을 깨울 때) 서버에 다시 확인합니다.</li>
       <li>보관 기간: 30일 동안 확인이 없으면 데이터베이스에서 삭제하고(다른 신청이 처리될 때 함께 지웁니다), 그만큼 오래된 증표는 받지 않습니다. 앱을 지우면 기기의 신청 식별값과 증표가 삭제되고, 서버의 신청 식별값은 마지막 확인부터 30일 뒤 삭제됩니다.</li>
       <li>신청하지 않아도 지하철 기능은 모두 쓸 수 있습니다.</li>
@@ -315,7 +315,7 @@
     <h2>11. 개인정보처리방침 변경 안내</h2>
     <p>본 방침이 변경될 경우, 변경 내용은 이 페이지에 최신 수정일과 함께 게시됩니다.</p>
     <ul>
-      <li>2026-12-09: 버스 이용 신청(신청 식별값과 승인 증표, 서버에 두는 항목과 30일 보관, 서울·경기 한 번 신청) 반영. 알림 시간대 깨움 등록의 저장 위치와 함께 적는 시각, 끝난 잠금 화면 시작 토큰의 즉시 삭제, IPv6 접속 주소로 호출 수를 세는 방식 반영</li>
+      <li>2026-12-09: 버스 이용 신청(신청 식별값과 승인 증표, 서버에 두는 항목과 30일 보관, 서울·경기 한 번 신청) 반영. 알림 시간대 깨움 등록의 저장 위치와 함께 적는 시각, 끝난 잠금 화면 시작 토큰의 즉시 삭제, IPv6 접속 주소로 호출 수를 세는 방식 반영. 승인 증표를 받을 때 신청이 지금도 승인돼 있는지 확인하는 것 반영</li>
       <li>2026-12-08: 잠금 화면 표시를 알림 시간대 끝까지 두는 경우의 보관 시간(최대 8시간, 그 뒤 30분 안에 삭제) 반영. 반경 안인 곳과 Apple Watch로 전달하는 항목, 접속 IP 주소와 버스 도착 정보의 임시 저장 시간, 이용 집계의 세는 항목과 보관 기준, Apple 지도 사용을 실제 동작에 맞게 고침</li>
       <li>2026-12-07: 알림 시간대 시작 때 앱 깨우기와 반경 안인 곳 알림(72시간 뒤 삭제), 이용 집계의 동의·1시간 단위 횟수·보관 방식 반영</li>
       <li>2026-11-09: 잠금 화면 표시의 서버 푸시(푸시 토큰과 표시 중인 역·정류장의 일시 저장, Apple 푸시 서비스로의 전달)와 역·정류장별 이용 횟수 집계 반영</li>
@@ -424,7 +424,7 @@
       <li>Sent when you apply: a random application identifier the App creates on your device. Your name, contact details, location coordinates, and device information are not sent. The application identifier is different from the installation identifier used for alert-hours wake-ups, and the server does not link the two.</li>
       <li>Kept on our server: the application identifier, the approved/waiting/rejected status, the order and time of application, when it was approved and when the approval takes effect, and the date it was last checked. This is stored in the server database (on disk). The stops you look up, your IP address, and push tokens are not stored with it.</li>
       <li>Grant: if the application is approved, the server returns a grant signed over the application identifier and the date it was issued (the day you applied or last checked), which the App stores on your device. The App sends this grant with bus route and arrival lookups, bus Lock Screen display registrations, and alert-hours wake-up registrations that include a bus stop. It is not sent with subway lookups or list downloads.</li>
-      <li>What the server does with the grant: it only checks that the application is approved (the signature and date). Because the grant contains the application identifier, the server can tell that bus requests come from the same application, but it does not store or log the grant or application identifier together with the stops looked up.</li>
+      <li>What the server does with the grant: it checks the signature and date, and uses the application identifier in the grant to check in its application records that the application is still approved (if the operator deletes, rejects, or revokes the application, the grant can no longer be used for buses). The result is kept in server memory with the application identifier for only 30 seconds. Because the grant contains the application identifier, the server can tell that bus requests come from the same application, but it does not store or log the grant or application identifier together with the stops looked up.</li>
       <li>Rechecking: the App checks the status of your application with the server once a day (when you open the App or when the server wakes it).</li>
       <li>Retention: applications not checked for 30 days are deleted from the database (removed when another application is processed), and grants that old are no longer accepted. Uninstalling the App deletes the application identifier and grant on your device, and the server deletes the application 30 days after it was last checked.</li>
       <li>All subway features work without applying.</li>
@@ -479,7 +479,7 @@
     <h2>11. Changes to This Policy</h2>
     <p>Changes will be posted on this page with the latest update date.</p>
     <ul>
-      <li>2026-12-09: Added bus access applications (application identifier and grant, what the server keeps and its 30-day retention, one application for both Seoul and Gyeonggi). Added where the alert-hours wake-up registration is stored and the times recorded with it, immediate deletion of expired Lock Screen start tokens, and how IPv6 addresses are counted</li>
+      <li>2026-12-09: Added bus access applications (application identifier and grant, what the server keeps and its 30-day retention, one application for both Seoul and Gyeonggi). Added where the alert-hours wake-up registration is stored and the times recorded with it, immediate deletion of expired Lock Screen start tokens, and how IPv6 addresses are counted. Added that the server checks whether the application is still approved when it receives a grant</li>
       <li>2026-12-08: Updated how long Lock Screen display data is kept when the display stays until the end of your alert hours (8 hours at most, deleted within 30 minutes after that). Corrected the items reported for places within the radius and sent to Apple Watch, how long IP addresses and bus arrivals are held, what usage counts include and how long they are kept, and the use of Apple Maps to match actual behavior</li>
       <li>2026-12-07: Added waking the App when alert hours start and reporting places you are within the radius of (deleted after 72 hours), and updated usage counts with consent, hourly counts, and retention</li>
       <li>2026-11-09: Added server push for the Lock Screen display (temporary storage of push tokens and the station or stop being shown, delivery through Apple's push service) and daily usage counts per station or stop</li>
