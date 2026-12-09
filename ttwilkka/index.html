@@ -172,7 +172,7 @@
   <!-- ============ KOREAN ============ -->
   <div id="content-ko" class="content active">
     <h1>뛸까(ttwilkka) 개인정보처리방침</h1>
-    <div class="last-updated">최종 수정일: 2026-12-08</div>
+    <div class="last-updated">최종 수정일: 2026-12-09</div>
 
     <p>뛸까(ttwilkka, 이하 "앱")는 등록한 지하철역이나 버스 정류장 근처에 가면 다음 열차·버스 도착 시간과 걸음 속도를 알려주는 앱입니다.
     본 방침은 개인정보 보호법(PIPA), 위치정보의 보호 및 이용 등에 관한 법률, EU 일반 데이터 보호 규정(GDPR),
@@ -183,8 +183,8 @@
       <li>앱은 회원가입·로그인 기능이 없으며 이름, 이메일, 전화번호 등 계정 정보를 수집하지 않습니다.</li>
       <li><strong>위치 좌표와 거리는 기기 안에서만 처리하며 서버로 전송하거나 저장하지 않습니다.</strong> 다만 잠금 화면 표시(실시간 현황)를 켠 곳에서는, 표시하는 동안 그 역·정류장과 푸시 토큰이 서버에 일시적으로 저장됩니다(표시가 끝나면 삭제. 앱이 다시 알리지 않아도 60분 뒤, 알림 시간대 안에서 켜진 표시는 그 시간대가 끝날 때(최대 8시간) 표시를 끝내고 30분 안에 삭제). 또 알림 시간대가 시작될 때 표시를 바로 띄우려고, 등록한 곳 중 지금 반경 안에 있는 곳의 역·정류장 정보를 서버에 알립니다(반경을 벗어나면 삭제, 최대 72시간).</li>
       <li><strong>건강 앱의 걷기 속도는 사용자가 설정에서 켠 경우에만 읽고, 기기 안에서만 사용하며 서버로 전송하지 않습니다.</strong></li>
-      <li>서버로는 조회하는 지하철 탑승 지점과 방향, 버스 정류장과 노선만 전송됩니다. 역·정류장 검색은 기기에 내려받은 목록에서 하므로 검색어를 보내지 않습니다(목록을 아직 받지 못했을 때만 보냄). 이 정보로 사용자를 식별하지 않습니다.</li>
-      <li>Apple Watch 앱을 쓰면 등록한 역·정류장 목록, 그중 지금 가까운 곳이 어디인지, 이용 통계 동의 여부가 사용자의 짝지은 Apple Watch로만 전달됩니다. 개발자 서버를 거치지 않습니다.</li>
+      <li>서버로는 조회하는 지하철 탑승 지점과 방향, 버스 정류장과 노선만 전송됩니다. 역·정류장 검색은 기기에 내려받은 목록에서 하므로 검색어를 보내지 않습니다(목록을 아직 받지 못했을 때만 보냄). 이 정보로 사용자를 식별하지 않습니다. 버스 도착 정보는 이용 신청을 받아 승인된 분께 제공하며, 신청에는 앱이 만든 임의의 신청 식별값만 보냅니다(5항 '버스 이용 신청').</li>
+      <li>Apple Watch 앱을 쓰면 등록한 역·정류장 목록, 그중 지금 가까운 곳이 어디인지, 이용 통계 동의 여부, 버스 이용 승인 증표가 사용자의 짝지은 Apple Watch로만 전달됩니다. 개발자 서버를 거치지 않습니다.</li>
       <li>광고와 추적 기능이 없습니다. 이용자가 동의한 경우에만 서비스 개선을 위해 역·정류장별 이용 횟수를 집계하며, 이 집계에는 기기나 사용자를 구분하는 정보가 없습니다.</li>
     </ul>
 
@@ -225,7 +225,8 @@
       <tr><td>역·정류장 목록과 공휴일</td><td>검색과 지도에 쓰려고 서버에서 내려받은 공개 목록과 그 버전 값. 개인정보가 아닙니다.</td></tr>
       <tr><td>알림 기록</td><td>같은 곳의 알림이 반복되지 않도록 남기는 마지막 알림 시각</td></tr>
       <tr><td>앱 설정</td><td>첫 실행 안내를 마쳤는지 등</td></tr>
-      <tr><td>Apple Watch에 둔 목록</td><td>Apple Watch 앱이 설치된 경우, iPhone에서 등록한 역·정류장 목록의 사본, iPhone이 알려 준 지금 가까운 곳(등록한 곳의 식별값과 반경 안인지), 이용 통계 동의 여부. 컴플리케이션에서 고른 곳과 노선</td></tr>
+      <tr><td>버스 이용 신청</td><td>앱이 만든 임의의 신청 식별값, 승인·대기·거절 상태, 서버가 준 승인 증표. 신청 식별값과 승인 증표는 버스 조회 때 서버로 보냅니다(5항 '버스 이용 신청').</td></tr>
+      <tr><td>Apple Watch에 둔 목록</td><td>Apple Watch 앱이 설치된 경우, iPhone에서 등록한 역·정류장 목록의 사본, iPhone이 알려 준 지금 가까운 곳(등록한 곳의 식별값과 반경 안인지), 이용 통계 동의 여부, 버스 이용 승인 증표. 컴플리케이션에서 고른 곳과 노선</td></tr>
     </table>
     <p>앱을 삭제하면 위 데이터는 모두 함께 삭제됩니다. Apple Watch에 둔 목록은 워치 앱을 삭제하면 삭제됩니다.</p>
 
@@ -234,14 +235,14 @@
     <table>
       <tr><th>항목</th><th>목적</th><th>보관</th></tr>
       <tr><td>지하철 탑승 지점 번호와 방향</td><td>열차 도착 정보 조회</td><td>보관하지 않음</td></tr>
-      <tr><td>버스 정류장과 노선 번호</td><td>노선 목록과 버스 도착 정보 조회</td><td>보관하지 않음. 같은 정류장의 도착 정보만 서버에서 20~60초(공공 API가 실패할 때 대신 줄 값은 2분), 노선 목록은 12시간 임시 저장</td></tr>
+      <tr><td>버스 정류장과 노선 번호, 버스 이용 승인 증표</td><td>노선 목록과 버스 도착 정보 조회. 증표로 승인된 신청인지 확인</td><td>보관하지 않음. 같은 정류장의 도착 정보만 서버에서 20~60초(공공 API가 실패할 때 대신 줄 값은 2분), 노선 목록은 12시간 임시 저장</td></tr>
       <tr><td>내려받은 목록의 버전 값</td><td>역·정류장 목록과 공휴일이 바뀌었는지 확인 (하루 한 번)</td><td>보관하지 않음</td></tr>
       <tr><td>역·정류장 검색어</td><td>목록을 아직 내려받지 못했을 때만 서버에서 검색</td><td>보관하지 않음</td></tr>
-      <tr><td>접속 IP 주소</td><td>과도한 호출을 막기 위한 분당 호출 수 계산</td><td>디스크에 저장하지 않는 메모리 저장소에 약 90초 둔 뒤 폐기. 그 저장소에 닿지 못하는 동안에는 서버 프로세스의 메모리에서 세며 서버를 다시 시작하면 사라짐. 파일이나 데이터베이스에 기록하지 않음</td></tr>
+      <tr><td>접속 IP 주소</td><td>과도한 호출을 막기 위한 분당 호출 수 계산(IPv6 주소는 앞 64비트만 써서 셈)</td><td>디스크에 저장하지 않는 메모리 저장소에 약 90초 둔 뒤 폐기. 그 저장소에 닿지 못하는 동안에는 서버 프로세스의 메모리에서 세며 서버를 다시 시작하면 사라짐. 파일이나 데이터베이스에 기록하지 않음</td></tr>
       <tr><td>잠금 화면 표시의 푸시 토큰과 표시의 식별값, 표시 중인 역·정류장(탑승 지점과 방향 또는 정류장과 노선), 앱이 계산한 걸음 안내 문구와 그 대상 차의 도착 시각, 서버가 마지막으로 보낸 표시 내용, 표시를 끝낼 시각(알림 시간대 안이면 그 시간대가 끝나는 시각)</td><td>앱이 잠든 동안 잠금 화면·다이나믹 아일랜드의 도착 시간을 서버가 푸시로 고치기</td><td>표시가 끝나면 즉시 삭제. 앱이 다시 알리지 않으면 마지막으로 알린 때부터 60분 뒤, 알림 시간대 안에서 켜진 표시는 그 시간대가 끝날 때(최대 8시간) 표시를 끝내고, 그 뒤 늦어도 30분 안에 삭제</td></tr>
       <tr><td>잠금 화면 시작용 푸시 토큰과 표시 내용(역·정류장 이름, 노선, 방향, 도착 시각, 걸음 안내 문구)</td><td>화면이 꺼진 채 반경에 들어가 iOS가 앱의 표시 시작을 막았을 때, 서버가 푸시로 표시를 시작</td><td>보관하지 않음. 받은 즉시 Apple 푸시 서버로 전달</td></tr>
-      <tr><td>기기 푸시 토큰, 앱 설치마다 만든 임의의 식별값, 알림 시간대의 시작 시각(요일과 시각)</td><td>알림 시간대가 시작될 때 조용한 푸시로 앱을 깨우기</td><td>시간대가 있는 곳을 모두 끄면 삭제. 앱이 30일 동안 다시 알리지 않으면 삭제</td></tr>
-      <tr><td>지금 반경 안인 등록한 곳(역·정류장과 노선의 식별값과 방향, 등록한 이름과 노선 이름, 알림 시간대의 시작 시각과 요일, 공휴일에 쉬는지, 등록한 곳마다 앱이 만든 임의의 식별값)과 잠금 화면 시작용 푸시 토큰</td><td>알림 시간대가 시작될 때 서버가 잠금 화면 표시를 바로 띄우기</td><td>반경을 벗어나면 삭제. 앱이 다시 알리지 못해도 72시간이 지나면 삭제</td></tr>
+      <tr><td>기기 푸시 토큰, 앱 설치마다 만든 임의의 식별값, 알림 시간대의 시작 시각(요일과 시각)</td><td>알림 시간대가 시작될 때 조용한 푸시로 앱을 깨우기</td><td>서버의 데이터베이스(디스크)에 저장하며, 서버가 마지막으로 깨운 시각과 표시를 시작한 시각을 함께 적어 둠. 시간대가 있는 곳을 모두 끄면 삭제. 앱이 30일 동안 다시 알리지 않으면 삭제(기한이 지난 등록은 늦어도 1시간 안에 지움)</td></tr>
+      <tr><td>지금 반경 안인 등록한 곳(역·정류장과 노선의 식별값과 방향, 등록한 이름과 노선 이름, 알림 시간대의 시작 시각과 요일, 공휴일에 쉬는지, 등록한 곳마다 앱이 만든 임의의 식별값)과 잠금 화면 시작용 푸시 토큰</td><td>알림 시간대가 시작될 때 서버가 잠금 화면 표시를 바로 띄우기</td><td>반경을 벗어나면 삭제. 앱이 다시 알리지 못해도 72시간이 지나면 삭제. Apple이 잠금 화면 시작 토큰이 더는 쓰이지 않는다고 답하면 그 토큰과 반경 안인 곳의 정보를 바로 삭제</td></tr>
     </table>
     <h3>이용 집계</h3>
     <p>이용자가 동의한 경우에만, 서비스를 개선하고 서버와 공공 API 호출을 조절하려고 서버가 받은 요청을 역·정류장별 횟수로 셉니다.
@@ -252,6 +253,17 @@
       <li>넣지 않는 것: 이름, 기기 식별값, 접속 IP 주소, 푸시 토큰, 위치 좌표</li>
       <li>보관: 도착 조회와 공공 API 호출의 1시간 단위 횟수는 그날의 마지막 기록부터 7일 뒤 삭제합니다. 하루 횟수는 디스크에 저장하지 않는 메모리 저장소에 그날의 마지막 기록부터 최대 8일 둡니다. 날이 바뀌면 하루 횟수를 정리해 별도 저장소로 옮기고 400일 뒤 삭제하며, 이때 하루 5회 미만인 역·정류장은 이름을 지우고 '5회 미만' 한 항목으로 합칩니다.</li>
       <li>이미 센 횟수는 누구의 것인지 알 수 없어 동의를 철회해도 골라 지울 수 없으며, 보관 기간이 지나면 삭제됩니다. 광고와 추적에 쓰지 않고 제3자 분석 도구로 보내지 않습니다.</li>
+    </ul>
+    <h3>버스 이용 신청</h3>
+    <p>버스 도착 정보는 공공 API 이용 한도 때문에 정해진 인원까지만 제공합니다. 한 번 신청하면 서울·경기 버스를 함께 이용합니다. 지하철은 신청 없이 이용합니다.</p>
+    <ul>
+      <li>신청할 때 보내는 것: 앱이 기기에서 임의로 만든 신청 식별값. 이름, 연락처, 위치 좌표, 기기 정보는 보내지 않습니다. 신청 식별값은 알림 시간대 깨움에 쓰는 설치 식별값과 다른 값이며, 서버는 두 값을 서로 연결하지 않습니다.</li>
+      <li>서버에 두는 것: 신청 식별값, 승인·대기·거절 상태, 신청한 순서와 시각, 승인한 시각과 승인이 효력을 갖는 시각, 마지막으로 확인한 날짜. 서버의 데이터베이스(디스크)에 저장합니다. 조회한 정류장, 접속 IP 주소, 푸시 토큰은 함께 저장하지 않습니다.</li>
+      <li>승인 증표: 승인된 신청이면 서버가 신청 식별값과 증표를 내준 날짜(신청하거나 상태를 다시 확인한 날)에 서명한 증표를 앱에 돌려주고, 앱은 이를 기기에 저장합니다. 앱은 버스 노선·도착 조회, 버스 잠금 화면 표시 등록, 버스 정류장이 포함된 알림 시간대 깨움 등록에 이 증표를 함께 보냅니다. 지하철 조회와 목록 내려받기에는 보내지 않습니다.</li>
+      <li>서버가 증표로 하는 일: 승인된 신청인지(서명과 날짜)만 확인합니다. 증표에 신청 식별값이 들어 있어 같은 신청에서 온 버스 요청임을 서버가 알 수 있으나, 서버는 증표나 신청 식별값을 조회한 정류장과 함께 저장하거나 기록하지 않습니다.</li>
+      <li>다시 확인: 앱은 신청 상태를 하루에 한 번(앱을 열 때 또는 서버가 앱을 깨울 때) 서버에 다시 확인합니다.</li>
+      <li>보관 기간: 30일 동안 확인이 없으면 데이터베이스에서 삭제하고(다른 신청이 처리될 때 함께 지웁니다), 그만큼 오래된 증표는 받지 않습니다. 앱을 지우면 기기의 신청 식별값과 증표가 삭제되고, 서버의 신청 식별값은 마지막 확인부터 30일 뒤 삭제됩니다.</li>
+      <li>신청하지 않아도 지하철 기능은 모두 쓸 수 있습니다.</li>
     </ul>
     <p>Apple Watch 앱도 도착 정보를 보여주기 위해 같은 서버에 지하철 탑승 지점이나 버스 정류장·노선 번호를 보냅니다. 보내는 항목과 보관 방식은 위와 같습니다.</p>
     <p>서버는 위치 좌표, 건강 정보, 등록한 역·정류장 전체 목록, 광고 식별자를 받지 않습니다. 푸시 토큰은 Apple이 기기와 잠금 화면 표시에 발급하는 값이고, 설치 식별값은 앱이 임의로 만든 값입니다. 둘 다 이용자의 이름이나 계정과 연결되지 않습니다.
@@ -264,7 +276,7 @@
     이때 전달하는 정보와 보관 기간은 5항과 같습니다.</p>
     <p>잠금 화면 표시는 등록한 곳마다 '잠금 화면에 표시'로 끄거나, iOS 설정 → 뛸까 → 실시간 현황에서 모두 끌 수 있습니다. 끄면 잠금 화면 표시의 푸시 토큰과 역·정류장, 반경 안인 곳의 정보를 서버로 보내지 않습니다. 알림 시간대 시작에 앱을 깨우기 위한 등록(기기 푸시 토큰, 설치 식별값, 시작 시각)은 알림 시간대가 있는 곳이 켜져 있는 동안 보냅니다.
     알림은 iOS 설정에서 언제든지 끌 수 있습니다.</p>
-    <p>Apple Watch 앱이 설치되어 있으면 iPhone 앱은 등록한 역·정류장 목록, 그중 지금 가까운 곳이 어디인지(등록한 곳의 식별값과 반경 안인지), 이용 통계 동의 여부를 Apple의 WatchConnectivity 기능으로 짝지은 Apple Watch에 직접 전달합니다.
+    <p>Apple Watch 앱이 설치되어 있으면 iPhone 앱은 등록한 역·정류장 목록, 그중 지금 가까운 곳이 어디인지(등록한 곳의 식별값과 반경 안인지), 이용 통계 동의 여부, 버스 이용 승인 증표를 Apple의 WatchConnectivity 기능으로 짝지은 Apple Watch에 직접 전달합니다.
     위치 좌표와 건강 정보는 전달하지 않으며, 이 전달은 개발자 서버를 거치지 않습니다.</p>
 
     <h2>7. 처리 위탁 및 국외 이전</h2>
@@ -293,6 +305,7 @@
       <li>기기 내 데이터는 앱에서 등록한 역·정류장을 지우거나 앱을 삭제하면 제거됩니다.</li>
       <li>잠금 화면 표시를 끝내거나 끄면 서버의 푸시 토큰과 역·정류장 정보가 삭제됩니다. 알림 시간대가 있는 곳을 모두 끄면 서버의 깨움 등록이 삭제됩니다.</li>
       <li>이용 집계 동의는 앱의 설정 → 이용 통계에서 언제든 바꿀 수 있습니다.</li>
+      <li>버스 이용 신청은 앱을 삭제하면 기기에서 지워지고, 서버의 신청 정보는 마지막 확인부터 30일 뒤 삭제됩니다.</li>
       <li>개발자는 이름, 연락처 등 사용자를 식별할 수 있는 정보를 보관하지 않으며, 이용 집계에도 개인을 구분하는 정보가 없어 특정인의 기록을 찾아 열람·삭제할 수 없습니다. 그 밖의 문의는 아래 이메일로 연락 주십시오.</li>
     </ul>
     <div class="highlight-box">
@@ -302,6 +315,7 @@
     <h2>11. 개인정보처리방침 변경 안내</h2>
     <p>본 방침이 변경될 경우, 변경 내용은 이 페이지에 최신 수정일과 함께 게시됩니다.</p>
     <ul>
+      <li>2026-12-09: 버스 이용 신청(신청 식별값과 승인 증표, 서버에 두는 항목과 30일 보관, 서울·경기 한 번 신청) 반영. 알림 시간대 깨움 등록의 저장 위치와 함께 적는 시각, 끝난 잠금 화면 시작 토큰의 즉시 삭제, IPv6 접속 주소로 호출 수를 세는 방식 반영</li>
       <li>2026-12-08: 잠금 화면 표시를 알림 시간대 끝까지 두는 경우의 보관 시간(최대 8시간, 그 뒤 30분 안에 삭제) 반영. 반경 안인 곳과 Apple Watch로 전달하는 항목, 접속 IP 주소와 버스 도착 정보의 임시 저장 시간, 이용 집계의 세는 항목과 보관 기준, Apple 지도 사용을 실제 동작에 맞게 고침</li>
       <li>2026-12-07: 알림 시간대 시작 때 앱 깨우기와 반경 안인 곳 알림(72시간 뒤 삭제), 이용 집계의 동의·1시간 단위 횟수·보관 방식 반영</li>
       <li>2026-11-09: 잠금 화면 표시의 서버 푸시(푸시 토큰과 표시 중인 역·정류장의 일시 저장, Apple 푸시 서비스로의 전달)와 역·정류장별 이용 횟수 집계 반영</li>
@@ -317,7 +331,7 @@
   <!-- ============ ENGLISH ============ -->
   <div id="content-en" class="content">
     <h1>Ttwilkka (뛸까) Privacy Policy</h1>
-    <div class="last-updated">Last Updated: December 8, 2026</div>
+    <div class="last-updated">Last Updated: December 9, 2026</div>
 
     <p>Ttwilkka ("the App") tells you when the next train or bus arrives and suggests a walking pace when you get near a
     subway station or bus stop you registered. This policy explains how the App handles data, in line with the Korean
@@ -329,8 +343,8 @@
       <li>The App has no sign-up or login and collects no account information such as name, email, or phone number.</li>
       <li><strong>Location coordinates and distances are processed only on your device and are never sent to or stored on a server.</strong> However, for places where the Lock Screen display (Live Activity) is on, the station or stop being shown and a push token are kept on our server temporarily while it is shown (deleted when it ends; even if the App does not check in, the display is ended after 60 minutes, or at the end of your alert hours if it was shown during them (8 hours at most), and the data is deleted within 30 minutes after that). Also, to show the display right when your alert hours start, the App tells our server which of your registered places you are currently within the radius of (deleted when you leave, within 72 hours at most).</li>
       <li><strong>Walking speed from the Health app is read only if you turn it on in Settings, is used only on your device, and is never sent to a server.</strong></li>
-      <li>Only the subway platform and direction, or the bus stop and routes, you look up are sent to the server. Station and stop search runs on a list downloaded to your device, so search terms are not sent (only while the list has not been downloaded yet). None of this is used to identify you.</li>
-      <li>If you use the Apple Watch app, your list of registered stations and stops, which of them you are currently near, and your usage statistics choice are sent only to your paired Apple Watch, never through our server.</li>
+      <li>Only the subway platform and direction, or the bus stop and routes, you look up are sent to the server. Station and stop search runs on a list downloaded to your device, so search terms are not sent (only while the list has not been downloaded yet). None of this is used to identify you. Bus arrival information is provided to people whose application has been approved; applying sends only a random application identifier created by the App (see "Bus Access Applications" in Section 5).</li>
+      <li>If you use the Apple Watch app, your list of registered stations and stops, which of them you are currently near, your usage statistics choice, and your bus access grant are sent only to your paired Apple Watch, never through our server.</li>
       <li>The App contains no ads or tracking. Only if you agree, we count usage per station or stop to improve the service; these counts contain nothing that distinguishes a device or person.</li>
     </ul>
 
@@ -374,7 +388,8 @@
       <tr><td>Station and stop lists, holidays</td><td>Public lists downloaded from our server for search and the map, with their version value. Not personal information.</td></tr>
       <tr><td>Alert history</td><td>The time of the last alert per place, used to avoid repeated alerts</td></tr>
       <tr><td>App settings</td><td>Such as whether the first-run guide was completed</td></tr>
-      <tr><td>List on Apple Watch</td><td>If the Apple Watch app is installed, a copy of the stations and stops you registered on iPhone, the place you are currently near as reported by iPhone (the identifier of the registered place and whether you are within its radius), your usage statistics choice, and the place and route you chose for a complication</td></tr>
+      <tr><td>Bus access application</td><td>A random application identifier created by the App, the approved/waiting/rejected status, and the grant issued by our server. The application identifier and grant are sent to our server with bus lookups (see "Bus Access Applications" in Section 5).</td></tr>
+      <tr><td>List on Apple Watch</td><td>If the Apple Watch app is installed, a copy of the stations and stops you registered on iPhone, the place you are currently near as reported by iPhone (the identifier of the registered place and whether you are within its radius), your usage statistics choice, your bus access grant, and the place and route you chose for a complication</td></tr>
     </table>
     <p>Uninstalling the App removes all of this data. The list on Apple Watch is removed when you delete the watch app.</p>
 
@@ -384,14 +399,14 @@
     <table>
       <tr><th>Item</th><th>Purpose</th><th>Retention</th></tr>
       <tr><td>Subway platform number and direction</td><td>Looking up train arrivals</td><td>Not retained</td></tr>
-      <tr><td>Bus stop and route numbers</td><td>Looking up routes and bus arrivals</td><td>Not retained. The server briefly caches arrivals per stop for 20 to 60 seconds (2 minutes for the value served when the public API fails) and route lists for 12 hours</td></tr>
+      <tr><td>Bus stop and route numbers, bus access grant</td><td>Looking up routes and bus arrivals. The grant is used to check that the application is approved</td><td>Not retained. The server briefly caches arrivals per stop for 20 to 60 seconds (2 minutes for the value served when the public API fails) and route lists for 12 hours</td></tr>
       <tr><td>Version value of downloaded lists</td><td>Checking once a day whether the station/stop lists or holidays changed</td><td>Not retained</td></tr>
       <tr><td>Station or stop search term</td><td>Only when the list has not been downloaded yet</td><td>Not retained</td></tr>
-      <tr><td>IP address</td><td>Counting requests per minute to prevent abuse</td><td>Held for about 90 seconds in an in-memory store that is not written to disk, then discarded. While that store is unreachable, requests are counted in the server process memory, which is cleared when the server restarts. Not written to files or databases</td></tr>
+      <tr><td>IP address</td><td>Counting requests per minute to prevent abuse (IPv6 addresses are counted by their first 64 bits)</td><td>Held for about 90 seconds in an in-memory store that is not written to disk, then discarded. While that store is unreachable, requests are counted in the server process memory, which is cleared when the server restarts. Not written to files or databases</td></tr>
       <tr><td>Push token and identifier of a Lock Screen display, the station or stop being shown (platform and direction, or stop and routes), the walking-pace text the App computed with the arrival time it refers to, the content the server last sent to the display, and the time the display should end (the end of your alert hours, if it is shown during them)</td><td>Letting the server update arrival times on the Lock Screen and Dynamic Island by push while the App is asleep</td><td>Deleted as soon as the display ends. If the App does not check in, the display is ended 60 minutes after its last check-in, or at the end of your alert hours if it was shown during them (8 hours at most), and the data is deleted within 30 minutes after that</td></tr>
       <tr><td>Start push token and display content (station or stop name, line, direction, arrival times, walking-pace text)</td><td>Starting the display by push when iOS blocks the App from starting it, such as when you enter the radius with the screen off</td><td>Not retained. Forwarded immediately to Apple's push service</td></tr>
-      <tr><td>Device push token, a random identifier created per installation, and the start times of your alert hours (weekdays and time)</td><td>Waking the App with a silent push when your alert hours start</td><td>Deleted when you turn off all places with alert hours, or if the App does not check in for 30 days</td></tr>
-      <tr><td>Registered places you are currently within the radius of (station or stop and route identifiers and direction, the name you registered and the route name, the start time and weekdays of the alert hours, whether it rests on public holidays, and a random identifier the App creates for each registered place) and the Lock Screen start push token</td><td>Letting the server show the Lock Screen display right when your alert hours start</td><td>Deleted when you leave the radius, and after 72 hours even if the App cannot report it</td></tr>
+      <tr><td>Device push token, a random identifier created per installation, and the start times of your alert hours (weekdays and time)</td><td>Waking the App with a silent push when your alert hours start</td><td>Stored in the server database (on disk), together with when the server last woke the App and when it started a display. Deleted when you turn off all places with alert hours, or if the App does not check in for 30 days (expired registrations are removed within an hour)</td></tr>
+      <tr><td>Registered places you are currently within the radius of (station or stop and route identifiers and direction, the name you registered and the route name, the start time and weekdays of the alert hours, whether it rests on public holidays, and a random identifier the App creates for each registered place) and the Lock Screen start push token</td><td>Letting the server show the Lock Screen display right when your alert hours start</td><td>Deleted when you leave the radius, and after 72 hours even if the App cannot report it. If Apple reports that the Lock Screen start token is no longer valid, the token and the places within the radius are deleted right away</td></tr>
     </table>
     <h3>Usage Counts</h3>
     <p>Only if you agree, to improve the service and manage server and public API calls, the server counts the requests it receives per station or stop.
@@ -402,6 +417,17 @@
       <li>Not included: names, device identifiers, IP addresses, push tokens, location coordinates</li>
       <li>Retention: hourly counts of arrival lookups and public API calls are deleted 7 days after the last count of that day. Daily counts are held for up to 8 days after the last count of that day in an in-memory store that is not written to disk. When the day changes, daily counts are moved to a separate store and deleted after 400 days; stations or stops with fewer than 5 in a day lose their name and are merged into a single "fewer than 5" entry.</li>
       <li>Counts already taken cannot be attributed to anyone, so they cannot be selectively deleted when you withdraw consent; they are deleted when the retention period ends. They are not used for advertising or tracking and are not sent to third-party analytics tools.</li>
+    </ul>
+    <h3>Bus Access Applications</h3>
+    <p>Because of public API usage limits, bus arrival information is provided only up to a set number of people. One application covers buses in both Seoul and Gyeonggi. The subway can be used without applying.</p>
+    <ul>
+      <li>Sent when you apply: a random application identifier the App creates on your device. Your name, contact details, location coordinates, and device information are not sent. The application identifier is different from the installation identifier used for alert-hours wake-ups, and the server does not link the two.</li>
+      <li>Kept on our server: the application identifier, the approved/waiting/rejected status, the order and time of application, when it was approved and when the approval takes effect, and the date it was last checked. This is stored in the server database (on disk). The stops you look up, your IP address, and push tokens are not stored with it.</li>
+      <li>Grant: if the application is approved, the server returns a grant signed over the application identifier and the date it was issued (the day you applied or last checked), which the App stores on your device. The App sends this grant with bus route and arrival lookups, bus Lock Screen display registrations, and alert-hours wake-up registrations that include a bus stop. It is not sent with subway lookups or list downloads.</li>
+      <li>What the server does with the grant: it only checks that the application is approved (the signature and date). Because the grant contains the application identifier, the server can tell that bus requests come from the same application, but it does not store or log the grant or application identifier together with the stops looked up.</li>
+      <li>Rechecking: the App checks the status of your application with the server once a day (when you open the App or when the server wakes it).</li>
+      <li>Retention: applications not checked for 30 days are deleted from the database (removed when another application is processed), and grants that old are no longer accepted. Uninstalling the App deletes the application identifier and grant on your device, and the server deletes the application 30 days after it was last checked.</li>
+      <li>All subway features work without applying.</li>
     </ul>
     <p>The Apple Watch app also sends the subway platform or bus stop and route numbers to the same server to show arrivals. The items and retention are the same as above.</p>
     <p>The server does not receive your location coordinates, health data, your full list of registered stations and stops, or advertising identifiers. Push tokens are values Apple issues for your device and Lock Screen displays, and the installation identifier is a random value created by the App. Neither is linked to your name or account.
@@ -414,7 +440,7 @@
     The data sent and its retention are described in Section 5.</p>
     <p>You can turn off the Lock Screen display per place with "Show on Lock Screen", or entirely in iOS Settings → 뛸까 → Live Activities. When it is off, the Lock Screen push token, the station or stop, and the places you are within the radius of are not sent to our server. The registration used to wake the App when alert hours start (device push token, installation identifier, start times) is still sent while a place with alert hours is on.
     You can turn off notifications at any time in iOS Settings.</p>
-    <p>If the Apple Watch app is installed, the iPhone app sends your list of registered stations and stops, which of them you are currently near (the identifier of the registered place and whether you are within its radius), and your usage statistics choice directly to your paired
+    <p>If the Apple Watch app is installed, the iPhone app sends your list of registered stations and stops, which of them you are currently near (the identifier of the registered place and whether you are within its radius), your usage statistics choice, and your bus access grant directly to your paired
     Apple Watch using Apple's WatchConnectivity. Location coordinates and health data are not sent, and this transfer does not pass through our server.</p>
 
     <h2>7. Processors and International Transfer</h2>
@@ -443,6 +469,7 @@
       <li>Data on your device is removed when you delete registered stations and stops or uninstall the App.</li>
       <li>Ending or turning off the Lock Screen display deletes the push token and station or stop from our server. Turning off all places with alert hours deletes the wake-up registration from our server.</li>
       <li>You can change your usage statistics consent at any time in the App's Settings → Usage Statistics.</li>
+      <li>Your bus access application is removed from your device when you uninstall the App, and the server deletes it 30 days after it was last checked.</li>
       <li>The developer keeps no information that identifies you, such as your name or contact details, and the usage counts contain nothing that distinguishes individuals, so we cannot find, show, or delete a particular person's records. For other questions, contact us below.</li>
     </ul>
     <div class="highlight-box">
@@ -452,6 +479,7 @@
     <h2>11. Changes to This Policy</h2>
     <p>Changes will be posted on this page with the latest update date.</p>
     <ul>
+      <li>2026-12-09: Added bus access applications (application identifier and grant, what the server keeps and its 30-day retention, one application for both Seoul and Gyeonggi). Added where the alert-hours wake-up registration is stored and the times recorded with it, immediate deletion of expired Lock Screen start tokens, and how IPv6 addresses are counted</li>
       <li>2026-12-08: Updated how long Lock Screen display data is kept when the display stays until the end of your alert hours (8 hours at most, deleted within 30 minutes after that). Corrected the items reported for places within the radius and sent to Apple Watch, how long IP addresses and bus arrivals are held, what usage counts include and how long they are kept, and the use of Apple Maps to match actual behavior</li>
       <li>2026-12-07: Added waking the App when alert hours start and reporting places you are within the radius of (deleted after 72 hours), and updated usage counts with consent, hourly counts, and retention</li>
       <li>2026-11-09: Added server push for the Lock Screen display (temporary storage of push tokens and the station or stop being shown, delivery through Apple's push service) and daily usage counts per station or stop</li>
@@ -469,7 +497,7 @@
 <div class="footer">
   &copy; 2026 ttwilkka &middot;
   <a href="mailto:support@therene.co.kr">support@therene.co.kr</a> &middot;
-  <span>Last Updated: December 8, 2026</span>
+  <span>Last Updated: December 9, 2026</span>
 </div>
 
 <script>
